@@ -20,6 +20,7 @@ Applies to the following known sites:
 * https://discuss.codemirror.net
 * https://discuss.elastic.co/
 * https://forum.freecodecamp.org/
+* https://forum.glyphsapp.com/
 * https://forum.ionicframework.com/
 * https://forum.sublimetext.com/
 * https://forum.vuejs.org/
