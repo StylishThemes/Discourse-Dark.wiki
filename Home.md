@@ -27,6 +27,7 @@ Applies to the following known sites:
 * https://forums.docker.com/
 * https://forums.habitat.sh/
 * https://forums.meteor.com/
+* https://forums.swift.org/
 * https://forums.urbackup.org/
 * https://internals.rust-lang.org/
 * https://meta.discourse.org/
