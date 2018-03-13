@@ -19,6 +19,7 @@ Applies to the following known sites:
 * https://discuss.atom.io/
 * https://discuss.codemirror.net
 * https://discuss.elastic.co/
+* https://discuss.flexget.com/
 * https://forum.freecodecamp.org/
 * https://forum.glyphsapp.com/
 * https://forum.ionicframework.com/
@@ -27,6 +28,7 @@ Applies to the following known sites:
 * https://forums.docker.com/
 * https://forums.habitat.sh/
 * https://forums.meteor.com/
+* https://forums.sonarr.tv/
 * https://forums.swift.org/
 * https://forums.urbackup.org/
 * https://internals.rust-lang.org/
