@@ -12,6 +12,7 @@ Applies to the following known sites:
 * https://discourse.mcneel.com/
 * https://discourse.mozilla.org/
 * https://discourse.osmc.tv/
+* https://discourse.pijul.org/
 * https://discourse.roots.io/
 * https://discourse.ros.org/
 * https://discourse.slicer.org/
